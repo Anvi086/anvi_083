@@ -1,27 +1,24 @@
 /* ==========================================================================
-   Project 3 — case study styles
-   Layout concept: Anvi's case-study format (sticky header, progress bar,
+   Project 3: Milky Way case study
+   Same case study layout as the other projects (sticky header, progress bar,
    hero with a playable stage, side nav, card sections), painted in the
    instrument's own space palette.
 
-   Contents
-   1.  Tokens & themes
-   2.  Base & typography
-   3.  Header & progress bar
+   1.  Tokens and themes
+   2.  Base and typography
+   3.  Header and progress bar
    4.  Layout helpers
-   5.  Hero & buttons
+   5.  Hero and buttons
    6.  Playable stage
-   7.  Case-study layout & side nav
-   8.  Cards, bands & tabs
-   9.  Swatches, bars, tables & timeline
-   10. Images & galleries (sketch, mockup, MMT before/after, etc.)
-   11. Previous / next project, footer & header name link
-   12. Responsive & reduced motion
+   7.  Case study layout and side nav
+   8.  Cards, bands and tabs
+   9.  Swatches, bars, tables and timeline
+   10. Images and galleries (use for your sketches and mockups)
+   11. Previous / next project and footer
+   12. Responsive and reduced motion
    ========================================================================== */
 
-
-/* 1. Tokens & themes
-   ========================================================================== */
+/* ---------- 1. Tokens and themes ---------- */
 :root {
   --bg: #f5f2f9;
   --ink: #1a1220;
@@ -35,9 +32,9 @@
   --deepink: #f0f6f0;
   --blue: #9fb2ff;
 
-  --d: 'Unbounded', 'Work Sans', system-ui, sans-serif;
-  --b: 'Work Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --m: 'Space Mono', ui-monospace, Menlo, Consolas, monospace;
+  --d: "Unbounded", "Work Sans", system-ui, sans-serif;
+  --b: "Work Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --m: "Space Mono", ui-monospace, Menlo, Consolas, monospace;
 
   --gut: max(clamp(18px, 5vw, 56px), env(safe-area-inset-left, 0px));
   --gutr: max(clamp(18px, 5vw, 56px), env(safe-area-inset-right, 0px));
@@ -67,9 +64,7 @@
   color-scheme: dark;
 }
 
-
-/* 2. Base & typography
-   ========================================================================== */
+/* ---------- 2. Base and typography ---------- */
 * {
   box-sizing: border-box;
 }
@@ -86,7 +81,7 @@ body {
   font: 17px/1.65 var(--b);
 }
 
-/* fills the notch area on phones */
+/* Fills the notch area on phones */
 body::before {
   content: "";
   position: fixed;
@@ -108,22 +103,22 @@ a {
 }
 
 img {
-  max-width: 100%;
   display: block;
+  max-width: 100%;
 }
 
 .eb {
+  margin: 0 0 8px;
   font: 700 12px var(--b);
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--acc);
-  margin: 0 0 8px;
 }
 
 h1 {
-  font: 700 clamp(32px, 5.2vw, 64px) / 1.08 var(--d);
-  letter-spacing: -0.03em;
   margin: 0 0 18px;
+  font: 700 clamp(32px, 5.2vw, 64px)/1.08 var(--d);
+  letter-spacing: -0.03em;
   text-wrap: balance;
 }
 
@@ -133,15 +128,15 @@ h1 em {
 }
 
 h2 {
-  font: 700 clamp(26px, 4vw, 42px) / 1.12 var(--d);
-  letter-spacing: -0.025em;
   margin: 0 0 16px;
+  font: 700 clamp(26px, 4vw, 42px)/1.12 var(--d);
+  letter-spacing: -0.025em;
   text-wrap: balance;
 }
 
 h3 {
-  font: 700 20px / 1.25 var(--d);
   margin: 36px 0 8px;
+  font: 700 20px/1.25 var(--d);
 }
 
 p,
@@ -150,20 +145,20 @@ li {
 }
 
 .lead {
+  max-width: 560px;
   font-size: clamp(18px, 2vw, 22px);
   color: var(--mut);
-  max-width: 560px;
 }
 
 pre {
   margin: 14px 0 0;
-  overflow-x: auto;
+  padding: 14px 16px;
   border: 2px solid var(--ink);
   border-radius: 14px;
   background: var(--deep);
   color: var(--deepink);
-  padding: 14px 16px;
-  font: 400 13px / 1.65 var(--m);
+  font: 400 13px/1.65 var(--m);
+  overflow-x: auto;
 }
 
 code {
@@ -175,17 +170,15 @@ code {
   color: var(--blue);
 }
 
-
-/* 3. Header & progress bar
-   ========================================================================== */
+/* ---------- 3. Header and progress bar ---------- */
 #pg {
   position: fixed;
   left: 0;
   top: env(safe-area-inset-top, 0px);
-  height: 3px;
-  width: 0;
-  background: var(--acc);
   z-index: 70;
+  width: 0;
+  height: 3px;
+  background: var(--acc);
 }
 
 header {
@@ -193,12 +186,12 @@ header {
   top: env(safe-area-inset-top, 0px);
   z-index: 50;
   display: flex;
-  justify-content: space-between;
   align-items: center;
+  justify-content: space-between;
   gap: 12px;
   padding: 12px var(--gutr) 12px var(--gut);
-  background: var(--bg);
   border-bottom: 1.5px solid var(--line);
+  background: var(--bg);
   font-size: 14px;
   font-weight: 500;
 }
@@ -207,18 +200,31 @@ header b {
   font: 700 15px var(--d);
 }
 
-/* theme toggle */
+/* Name in the header links back to the portfolio */
+.brand {
+  color: inherit;
+  text-decoration: none;
+}
+
+.brand:hover {
+  opacity: 0.7;
+}
+
+/* Theme toggle */
 #th {
   all: unset;
-  cursor: pointer;
   padding: 4px 10px;
   border: 1.5px solid var(--ink);
   border-radius: 99px;
+  cursor: pointer;
 }
 
+#th:focus-visible {
+  outline: 3px solid var(--acc);
+  outline-offset: 2px;
+}
 
-/* 4. Layout helpers
-   ========================================================================== */
+/* ---------- 4. Layout helpers ---------- */
 .wrap {
   max-width: 1140px;
   margin: 0 auto;
@@ -242,43 +248,13 @@ header b {
   color: var(--mut);
 }
 
-
-/* 5. Hero & buttons
-   ========================================================================== */
+/* ---------- 5. Hero and buttons ---------- */
 .hero {
   display: grid;
   grid-template-columns: 1.05fr 0.95fr;
-  gap: 34px;
   align-items: center;
+  gap: 34px;
   padding: 6vh 0 3vh;
-}
-
-.hs {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
-  gap: 12px;
-  margin: 28px 0 4px;
-}
-
-.hs div {
-  padding: 14px 16px;
-  border-radius: 16px;
-  background: var(--deep);
-  color: var(--deepink);
-}
-
-.hs b {
-  display: block;
-  font: 700 30px / 1 var(--d);
-  color: var(--sun);
-}
-
-.hs small {
-  font-size: 13px;
-  opacity: 0.85;
-  display: block;
-  margin-top: 4px;
-  line-height: 1.3;
 }
 
 .cta {
@@ -300,6 +276,7 @@ header b {
   font-weight: 700;
   font-size: 15px;
   text-decoration: none;
+  transition: transform 0.15s;
 }
 
 .btn.o {
@@ -311,16 +288,42 @@ header b {
   transform: translateY(-2px);
 }
 
+.hs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 12px;
+  margin: 28px 0 4px;
+}
 
-/* 6. Playable stage
-   ========================================================================== */
-.stage {
+.hs div {
+  padding: 14px 16px;
+  border-radius: 16px;
   background: var(--deep);
   color: var(--deepink);
-  border-radius: 24px;
+}
+
+.hs b {
+  display: block;
+  font: 700 30px/1 var(--d);
+  color: var(--sun);
+}
+
+.hs small {
+  display: block;
+  margin-top: 4px;
+  font-size: 13px;
+  line-height: 1.3;
+  opacity: 0.85;
+}
+
+/* ---------- 6. Playable stage ---------- */
+.stage {
+  position: relative;
   padding: 18px;
   border: 2px solid var(--ink);
-  position: relative;
+  border-radius: 24px;
+  background: var(--deep);
+  color: var(--deepink);
   overflow: hidden;
 }
 
@@ -329,9 +332,9 @@ header b {
   flex-wrap: wrap;
   justify-content: space-between;
   gap: 4px 14px;
+  margin-bottom: 10px;
   font-size: 13px;
   opacity: 0.9;
-  margin-bottom: 10px;
 }
 
 .stage .st {
@@ -340,11 +343,11 @@ header b {
 }
 
 .sky {
+  position: relative;
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 8px;
   align-items: center;
-  position: relative;
+  gap: 8px;
 }
 
 .cell {
@@ -356,7 +359,7 @@ header b {
 }
 
 .cell .nm {
-  font: 400 11px var(--m);
+  font: 400 12px var(--m);
   text-align: center;
   opacity: 0.85;
 }
@@ -383,16 +386,16 @@ header b {
   width: calc(var(--s, 1) * 86%);
   min-width: 44px;
   aspect-ratio: 1;
+  padding: 0;
   border: 0;
   border-radius: 50%;
-  padding: 0;
-  cursor: pointer;
   background: radial-gradient(
     circle at 32% 30%,
     #fff9 0,
     var(--c) 38%,
     color-mix(in srgb, var(--c) 55%, #000) 100%
   );
+  cursor: pointer;
   transition: box-shadow 0.2s, transform 0.15s;
   -webkit-tap-highlight-color: transparent;
 }
@@ -418,11 +421,11 @@ header b {
   left: 50%;
   top: 0;
   aspect-ratio: 1;
-  border-radius: 50%;
   border: 2px solid var(--c);
-  pointer-events: none;
-  transform: translate(-50%, 0) scale(1);
+  border-radius: 50%;
   opacity: 0.85;
+  transform: translate(-50%, 0) scale(1);
+  pointer-events: none;
   animation: rip 1.1s ease-out forwards;
 }
 
@@ -466,9 +469,7 @@ header b {
   }
 }
 
-
-/* 7. Case-study layout & side nav
-   ========================================================================== */
+/* ---------- 7. Case study layout and side nav ---------- */
 .cs {
   display: grid;
   grid-template-columns: 160px 1fr;
@@ -491,10 +492,10 @@ header b {
 
 .side button {
   all: unset;
-  cursor: pointer;
   padding: 5px 0 5px 12px;
   border-left: 3px solid var(--line);
   color: var(--mut);
+  cursor: pointer;
 }
 
 .side button.on {
@@ -511,9 +512,7 @@ header b {
   margin-bottom: 100px;
 }
 
-
-/* 8. Cards, bands & tabs
-   ========================================================================== */
+/* ---------- 8. Cards, bands and tabs ---------- */
 .grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
@@ -526,17 +525,17 @@ header b {
 }
 
 .card {
+  min-width: 0;
   padding: 18px 20px;
   border: 2px solid var(--ink);
   border-radius: 18px;
   background: var(--card);
-  min-width: 0;
 }
 
 .card b {
   display: block;
-  font: 700 16px / 1.3 var(--d);
   margin-bottom: 6px;
+  font: 700 16px/1.3 var(--d);
 }
 
 .card p {
@@ -545,19 +544,24 @@ header b {
   color: var(--mut);
 }
 
+.card p.big {
+  font-size: 17px;
+  color: var(--ink);
+}
+
 .num {
-  font: 700 34px / 1 var(--d);
-  color: var(--acc);
   margin-bottom: 8px;
+  font: 700 34px/1 var(--d);
+  color: var(--acc);
 }
 
 .band {
-  background: var(--deep);
-  color: var(--deepink);
+  margin: 24px 0;
+  padding: 26px;
   border: 2px solid var(--ink);
   border-radius: 22px;
-  padding: 26px;
-  margin: 24px 0;
+  background: var(--deep);
+  color: var(--deepink);
 }
 
 .band .eb {
@@ -577,12 +581,12 @@ header b {
 
 .tabs button {
   all: unset;
-  cursor: pointer;
   padding: 7px 14px;
   border: 2px solid var(--ink);
   border-radius: 99px;
   font-weight: 700;
   font-size: 14px;
+  cursor: pointer;
 }
 
 .tabs button.on {
@@ -603,8 +607,8 @@ header b {
 }
 
 .sol h4 {
-  font: 700 22px / 1.2 var(--d);
   margin: 0 0 10px;
+  font: 700 22px/1.2 var(--d);
 }
 
 .sol h5 {
@@ -619,36 +623,33 @@ header b {
   margin: 2px 0;
 }
 
-
-/* 9. Swatches, bars, tables & timeline
-   ========================================================================== */
+/* ---------- 9. Swatches, bars, tables and timeline ---------- */
 .sw {
   display: flex;
-  gap: 8px;
   flex-wrap: wrap;
+  gap: 8px;
   margin: 14px 0;
 }
 
 .sw button {
   all: unset;
-  cursor: pointer;
   min-width: 112px;
   padding: 36px 10px 8px;
-  border-radius: 14px;
-  font-size: 12px;
-  font-weight: 700;
-  text-align: center;
   border: 2px solid var(--ink);
+  border-radius: 14px;
   background: var(--c);
   color: var(--k, #171419);
-  transition: transform 0.15s;
+  font-size: 12px;
+  font-weight: 700;
   line-height: 1.25;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.15s;
 }
 
 .sw button small {
   display: block;
-  font: 400 11px var(--m);
-  font-weight: 400;
+  font: 400 12px var(--m);
 }
 
 .sw button:hover {
@@ -661,13 +662,13 @@ header b {
 }
 
 .copied {
-  font-size: 13px;
-  color: var(--mut);
   min-height: 1.4em;
   margin: 0;
+  font-size: 13px;
+  color: var(--mut);
 }
 
-/* bar charts */
+/* Bar chart of planet notes */
 .bars {
   margin: 18px 0;
   padding: 20px;
@@ -683,8 +684,8 @@ header b {
 .br {
   display: grid;
   grid-template-columns: 84px 1fr 118px;
-  gap: 10px;
   align-items: center;
+  gap: 10px;
   margin: 8px 0;
   font-size: 14px;
 }
@@ -703,26 +704,26 @@ header b {
 
 .bt i {
   display: block;
-  height: 100%;
   width: var(--w);
+  height: 100%;
   border-radius: 8px;
   background: var(--c);
   transition: width 1s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
-/* tables */
+/* Tables */
 .tw {
-  overflow-x: auto;
   margin: 20px 0;
   border: 2px solid var(--ink);
   border-radius: 16px;
   background: var(--card);
+  overflow-x: auto;
 }
 
 table {
-  border-collapse: collapse;
   width: 100%;
   min-width: 520px;
+  border-collapse: collapse;
   font-size: 15px;
 }
 
@@ -745,19 +746,36 @@ th {
   color: var(--mut);
 }
 
-/* type-scale samples */
-.t1 { font: 700 32px / 1.1 var(--d); }
-.t2 { font-weight: 700; font-size: 19px; }
-.t3 { color: var(--mut); }
-.t4 { font-weight: 700; font-size: 20px; }
-.t5 { font-weight: 600; font-size: 18px; }
+/* Type scale samples */
+.t1 {
+  font: 700 32px/1.1 var(--d);
+}
 
-/* timeline / log */
+.t2 {
+  font-weight: 700;
+  font-size: 19px;
+}
+
+.t3 {
+  color: var(--mut);
+}
+
+.t4 {
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.t5 {
+  font-weight: 600;
+  font-size: 18px;
+}
+
+/* Timeline */
 .log {
-  list-style: none;
   margin: 20px 0;
   padding: 0 0 0 6px;
   border-left: 2px solid var(--line);
+  list-style: none;
 }
 
 .log li {
@@ -777,9 +795,9 @@ th {
 }
 
 .log time {
+  display: block;
   font: 400 13px var(--m);
   color: var(--acc);
-  display: block;
 }
 
 .log b {
@@ -788,24 +806,29 @@ th {
 
 .log p {
   margin: 2px 0 0;
-  color: var(--mut);
   font-size: 15px;
+  color: var(--mut);
 }
 
+/* Placeholder note for sections still to fill in */
 .todo {
-  border: 1.5px dashed var(--mut);
   padding: 8px 12px;
+  border: 1.5px dashed var(--mut);
   border-radius: 10px;
-  color: var(--mut);
   font-size: 15px;
+  color: var(--mut);
 }
 
+/* ---------- 10. Images and galleries ----------
+   Patterns for your sketches and mockups:
 
-/* 10. Images & galleries
-   Usage: see project3-images-snippet.html
-   ========================================================================== */
+   <figure class="shot">
+     <img src="../assets/your-image.png" alt="Describe the image" loading="lazy" />
+     <figcaption><b>Label</b>Caption text</figcaption>
+   </figure>
 
-/* single figure: frame + caption */
+   Wrap two or three of them in <div class="gallery"> to sit side by side.
+   ---------- */
 .shot {
   margin: 24px 0;
   padding: 0;
@@ -822,12 +845,12 @@ th {
 }
 
 .shot figcaption {
+  max-width: none;
   padding: 12px 18px;
   border-top: 1.5px solid var(--line);
   font-size: 14px;
   line-height: 1.45;
   color: var(--mut);
-  max-width: none;
 }
 
 .shot figcaption b {
@@ -839,7 +862,7 @@ th {
   color: var(--acc);
 }
 
-/* zoom on hover for large screenshots */
+/* Zoom on hover for large screenshots */
 .shot.zoom {
   cursor: zoom-in;
 }
@@ -852,7 +875,7 @@ th {
   transform: scale(1.02);
 }
 
-/* gallery: 2–3 images in a row */
+/* Two or three images in a row */
 .gallery {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
@@ -861,9 +884,9 @@ th {
 }
 
 .gallery .shot {
-  margin: 0;
   display: flex;
   flex-direction: column;
+  margin: 0;
 }
 
 .gallery .shot img {
@@ -871,7 +894,7 @@ th {
   object-fit: cover;
 }
 
-/* before / after comparison (e.g. MMT original vs redesign) */
+/* Before / after comparison */
 .compare {
   margin: 28px 0;
 }
@@ -884,8 +907,8 @@ th {
 }
 
 .compare-row .shot {
-  margin: 0;
   position: relative;
+  margin: 0;
 }
 
 .tag {
@@ -894,8 +917,8 @@ th {
   left: 12px;
   z-index: 1;
   padding: 4px 10px;
-  border-radius: 99px;
   border: 2px solid var(--ink);
+  border-radius: 99px;
   background: var(--sun);
   color: #171419;
   font: 700 11px var(--b);
@@ -908,22 +931,21 @@ th {
   color: var(--on);
 }
 
-/* round portrait / avatar images */
+/* Round portrait images */
 .avatar {
   width: 96px;
   height: 96px;
+  border: 2px solid var(--ink);
   border-radius: 50%;
   object-fit: cover;
-  border: 2px solid var(--ink);
 }
 
-
-/* 11. Previous / next project, footer & back link
-   ========================================================================== */
+/* ---------- 11. Previous / next project and footer ---------- */
 .pager {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
   margin: 0 0 32px;
 }
 
@@ -945,17 +967,18 @@ th {
 .pager small {
   display: block;
   margin-bottom: 2px;
-  font: 700 10px var(--b);
+  font: 700 11px var(--b);
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--acc);
 }
 
 .pager b {
-  font: 700 15px / 1.2 var(--d);
+  font: 700 15px/1.2 var(--d);
 }
 
 .pager .next {
+  margin-left: auto;
   text-align: right;
 }
 
@@ -966,7 +989,7 @@ footer {
 }
 
 footer b {
-  font: 700 clamp(30px, 5vw, 54px) / 1 var(--d);
+  font: 700 clamp(30px, 5vw, 54px)/1 var(--d);
 }
 
 footer p {
@@ -974,19 +997,7 @@ footer p {
   color: var(--mut);
 }
 
-/* name in the header links to the portfolio landing page */
-.brand {
-  color: inherit;
-  text-decoration: none;
-}
-
-.brand:hover {
-  opacity: 0.7;
-}
-
-
-/* 12. Responsive & reduced motion
-   ========================================================================== */
+/* ---------- 12. Responsive and reduced motion ---------- */
 @media (max-width: 900px) {
   .hero {
     grid-template-columns: minmax(0, 1fr);
@@ -1003,13 +1014,8 @@ footer p {
 
 @media (max-width: 700px) {
   .g2,
-  .compare-row,
-  .pager {
+  .compare-row {
     grid-template-columns: minmax(0, 1fr);
-  }
-
-  .pager .next {
-    text-align: left;
   }
 
   .br {

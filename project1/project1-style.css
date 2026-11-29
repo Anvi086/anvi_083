@@ -1,25 +1,22 @@
 /* ==========================================================================
-   Project 1 — ghar. case study styles
+   Project 1: ghar. case study
    Palette: warm cream, maroon ink, rust accent, saffron and sage.
 
-   Contents
-   1.  Tokens & themes
-   2.  Base & typography
-   3.  Header & progress bar
-   4.  Hero & project details
-   5.  Case-study layout & side nav
-   6.  Cards, bands, figures & bars
-   7.  Tabs, personas & swatches
-   8.  Feature viewer & before/after
-   9.  Comparison table, stats & quotes
-   10. Lightbox & reveal animation
-   11. Next project, footer & header name link
-   12. Responsive & reduced motion
+   1.  Tokens and themes
+   2.  Base and typography
+   3.  Header and progress bar
+   4.  Hero and project details
+   5.  Case study layout and side nav
+   6.  Cards, bands, figures and bars
+   7.  Tabs, personas and swatches
+   8.  Feature viewer and before/after
+   9.  Comparison table, stats and quotes
+   10. Lightbox and reveal animation
+   11. Next project and footer
+   12. Responsive and reduced motion
    ========================================================================== */
 
-
-/* 1. Tokens & themes
-   ========================================================================== */
+/* ---------- 1. Tokens and themes ---------- */
 :root {
   --bg: #faf1e0;
   --ink: #3a0a06;
@@ -27,12 +24,12 @@
   --card: #fffaf0;
   --line: #56010426;
   --acc: #ba3c16;
-  --on: #fff;
+  --on: #ffffff;
   --sun: #f8ca1d;
-  --sage: #66765f;
+  --sage: #55654f;
 
-  --d: 'Playfair Display', Georgia, serif;
-  --b: 'Inter', system-ui, sans-serif;
+  --d: "Playfair Display", Georgia, serif;
+  --b: "Inter", system-ui, sans-serif;
 
   box-sizing: border-box;
   padding-top: env(safe-area-inset-top, 0px);
@@ -61,9 +58,7 @@
   --on: #1c0b09;
 }
 
-
-/* 2. Base & typography
-   ========================================================================== */
+/* ---------- 2. Base and typography ---------- */
 * {
   box-sizing: border-box;
 }
@@ -76,10 +71,10 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--ink);
-  font: 17px / 1.65 var(--b);
+  font: 17px/1.65 var(--b);
 }
 
-/* fills the notch area on phones */
+/* Fills the notch area on phones */
 body::before {
   content: "";
   position: fixed;
@@ -90,8 +85,8 @@ body::before {
 }
 
 img {
-  max-width: 100%;
   display: block;
+  max-width: 100%;
 }
 
 .wrap {
@@ -101,17 +96,17 @@ img {
 }
 
 .eb {
+  margin: 0 0 8px;
   font: 700 12px var(--b);
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--acc);
-  margin: 0 0 8px;
 }
 
 h1 {
-  font: 800 clamp(38px, 6vw, 76px) / 1.02 var(--d);
-  letter-spacing: -0.02em;
   margin: 0 0 18px;
+  font: 800 clamp(38px, 6vw, 76px)/1.02 var(--d);
+  letter-spacing: -0.02em;
 }
 
 h1 em {
@@ -120,14 +115,14 @@ h1 em {
 }
 
 h2 {
-  font: 800 clamp(30px, 4.6vw, 50px) / 1.08 var(--d);
-  letter-spacing: -0.02em;
   margin: 0 0 16px;
+  font: 800 clamp(30px, 4.6vw, 50px)/1.08 var(--d);
+  letter-spacing: -0.02em;
 }
 
 h3 {
-  font: 600 24px / 1.2 var(--d);
   margin: 36px 0 8px;
+  font: 600 24px/1.2 var(--d);
 }
 
 p,
@@ -140,22 +135,20 @@ li {
 }
 
 .lead {
+  max-width: 560px;
   font-size: clamp(18px, 2vw, 22px);
   color: var(--mut);
-  max-width: 560px;
 }
 
-
-/* 3. Header & progress bar
-   ========================================================================== */
+/* ---------- 3. Header and progress bar ---------- */
 #pg {
   position: fixed;
   left: 0;
   top: env(safe-area-inset-top, 0px);
-  height: 3px;
-  width: 0;
-  background: var(--acc);
   z-index: 70;
+  width: 0;
+  height: 3px;
+  background: var(--acc);
 }
 
 header {
@@ -163,11 +156,11 @@ header {
   top: env(safe-area-inset-top, 0px);
   z-index: 50;
   display: flex;
-  justify-content: space-between;
   align-items: center;
+  justify-content: space-between;
   padding: 12px clamp(18px, 5vw, 56px);
-  background: var(--bg);
   border-bottom: 1.5px solid var(--line);
+  background: var(--bg);
   font-size: 14px;
   font-weight: 500;
 }
@@ -176,59 +169,72 @@ header b {
   font: 600 20px var(--d);
 }
 
-/* theme toggle */
+/* Name in the header links back to the portfolio */
+.brand {
+  color: inherit;
+  text-decoration: none;
+}
+
+.brand:hover {
+  opacity: 0.7;
+}
+
+/* Theme toggle */
 #th {
   all: unset;
-  cursor: pointer;
   padding: 4px 10px;
   border: 1.5px solid var(--ink);
   border-radius: 99px;
+  cursor: pointer;
 }
 
+#th:focus-visible {
+  outline: 3px solid var(--acc);
+  outline-offset: 2px;
+}
 
-/* 4. Hero & project details
-   ========================================================================== */
+/* ---------- 4. Hero and project details ---------- */
 .hero {
   display: grid;
   grid-template-columns: 1.1fr 0.9fr;
-  gap: 30px;
   align-items: center;
+  gap: 30px;
   padding: 6vh 0 3vh;
 }
 
 .stage {
   position: relative;
-  height: min(520px, 70vw);
   display: flex;
-  justify-content: center;
   align-items: center;
+  justify-content: center;
+  height: min(520px, 70vw);
 }
 
 .stage img {
   position: absolute;
-  height: 92%;
   width: auto;
+  height: 92%;
   filter: drop-shadow(0 18px 30px #56010440);
   transition: transform 0.2s ease-out;
 }
 
 .stage .i2 {
   z-index: 2;
-  height: 100%;
   left: 0;
   right: 0;
+  height: 100%;
   margin: auto;
 }
 
-/* app icon floating beside the landing page */
+/* App icon floating beside the landing page */
 .badge {
   position: absolute;
   right: 2%;
   bottom: 2%;
+  z-index: 3;
   width: 84px !important;
   height: 84px !important;
   border-radius: 20px;
-  z-index: 3;
   animation: bob 3s ease-in-out infinite;
 }
 
@@ -255,9 +261,7 @@ header b {
   color: var(--mut);
 }
 
-
-/* 5. Case-study layout & side nav
-   ========================================================================== */
+/* ---------- 5. Case study layout and side nav ---------- */
 .cs {
   display: grid;
   grid-template-columns: 160px 1fr;
@@ -276,10 +280,10 @@ header b {
 
 .side button {
   all: unset;
-  cursor: pointer;
   padding: 5px 0 5px 12px;
   border-left: 3px solid var(--line);
   color: var(--mut);
+  cursor: pointer;
 }
 
 .side button.on {
@@ -292,19 +296,17 @@ header b {
   margin-bottom: 100px;
 }
 
-
-/* 6. Cards, bands, figures & bars
-   ========================================================================== */
+/* ---------- 6. Cards, bands, figures and bars ---------- */
 .band {
+  margin: 24px 0;
+  padding: 26px;
+  border-radius: 22px;
   background: var(--sage);
   color: #faf1e0;
-  border-radius: 22px;
-  padding: 26px;
-  margin: 24px 0;
 }
 
 .band .eb {
-  color: var(--sun);
+  color: #ffe27a;
 }
 
 .grid {
@@ -327,8 +329,8 @@ header b {
 
 .card b {
   display: block;
-  font: 600 19px / 1.25 var(--d);
   margin-bottom: 6px;
+  font: 600 19px/1.25 var(--d);
 }
 
 .card p {
@@ -338,27 +340,27 @@ header b {
 }
 
 .num {
-  font: 800 40px / 1 var(--d);
+  font: 800 40px/1 var(--d);
   color: var(--acc);
 }
 
-/* images with captions */
+/* Images with captions */
 .fig {
   margin: 22px 0;
 }
 
 .fig img {
-  border-radius: 16px;
-  border: 2px solid var(--ink);
-  cursor: zoom-in;
-  background: #fff;
   width: 100%;
+  border: 2px solid var(--ink);
+  border-radius: 16px;
+  background: #fff;
+  cursor: zoom-in;
 }
 
 .fig figcaption {
+  margin-top: 6px;
   font-size: 13px;
   color: var(--mut);
-  margin-top: 6px;
 }
 
 .two {
@@ -367,7 +369,7 @@ header b {
   gap: 16px;
 }
 
-/* horizontal bars (interview frustrations) */
+/* Horizontal bars (interview frustrations) */
 .bars {
   margin: 22px 0;
 }
@@ -375,8 +377,8 @@ header b {
 .br {
   display: grid;
   grid-template-columns: minmax(120px, 320px) 1fr 44px;
-  gap: 12px;
   align-items: center;
+  gap: 12px;
   margin: 10px 0;
   font-size: 15px;
 }
@@ -390,10 +392,10 @@ header b {
 
 .bt i {
   display: block;
-  height: 100%;
   width: 0;
-  background: var(--acc);
+  height: 100%;
   border-radius: 10px;
+  background: var(--acc);
   transition: width 1.1s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
@@ -401,9 +403,7 @@ header b {
   width: var(--w);
 }
 
-
-/* 7. Tabs, personas & swatches
-   ========================================================================== */
+/* ---------- 7. Tabs, personas and swatches ---------- */
 .tabs {
   display: flex;
   flex-wrap: wrap;
@@ -413,12 +413,12 @@ header b {
 
 .tabs button {
   all: unset;
-  cursor: pointer;
   padding: 7px 14px;
   border: 2px solid var(--ink);
   border-radius: 99px;
   font-weight: 700;
   font-size: 14px;
+  cursor: pointer;
 }
 
 .tabs button.on {
@@ -432,7 +432,7 @@ header b {
   outline-offset: 2px;
 }
 
-/* persona card */
+/* Persona card */
 .pers {
   display: grid;
   grid-template-columns: 150px 1fr;
@@ -444,33 +444,33 @@ header b {
 }
 
 .pers img {
-  border-radius: 16px;
-  border: 2px solid var(--acc);
   width: 150px;
   height: 190px;
+  border: 2px solid var(--acc);
+  border-radius: 16px;
   object-fit: cover;
 }
 
 .pers h4 {
-  font: 800 30px / 1 var(--d);
   margin: 0;
+  font: 800 30px/1 var(--d);
 }
 
 .pers .t {
+  margin-bottom: 6px;
   color: var(--acc);
   font-weight: 700;
-  margin-bottom: 6px;
 }
 
 .pers q {
   display: block;
-  font: italic 600 19px / 1.35 var(--d);
   margin: 10px 0;
+  font: italic 600 19px/1.35 var(--d);
 }
 
 .pers ul {
-  padding-left: 18px;
   margin: 4px 0;
+  padding-left: 18px;
 }
 
 .pers li {
@@ -501,24 +501,24 @@ header b {
   font-weight: 700;
 }
 
-/* colour swatches (click to copy) */
+/* Colour swatches (click to copy) */
 .sw {
   display: flex;
-  gap: 8px;
   flex-wrap: wrap;
+  gap: 8px;
   margin: 14px 0;
 }
 
 .sw button {
   all: unset;
-  cursor: pointer;
   min-width: 92px;
   padding: 34px 10px 8px;
+  border: 2px solid var(--ink);
   border-radius: 14px;
   font-size: 12px;
   font-weight: 700;
   text-align: center;
-  border: 2px solid var(--ink);
+  cursor: pointer;
   transition: transform 0.15s;
 }
 
@@ -526,37 +526,35 @@ header b {
   transform: translateY(-4px);
 }
 
-
-/* 8. Feature viewer & before/after
-   ========================================================================== */
+/* ---------- 8. Feature viewer and before/after ---------- */
 .fx {
   display: grid;
   grid-template-columns: minmax(220px, 0.9fr) 1.1fr;
-  gap: 34px;
   align-items: center;
+  gap: 34px;
   margin-top: 10px;
 }
 
-/* feature with no screens: text takes the full width */
+/* Feature with no screens: text takes the full width */
 .fx.noimg {
   grid-template-columns: 1fr;
 }
 
 .pv {
   display: flex;
-  gap: 10px;
-  justify-content: center;
-  min-height: 380px;
   align-items: center;
-  background: var(--sage);
-  border-radius: 26px;
+  justify-content: center;
+  gap: 10px;
+  min-height: 380px;
   padding: 22px;
+  border-radius: 26px;
+  background: var(--sage);
 }
 
 .pv img {
   max-width: 48%;
-  height: auto;
   max-height: 430px;
+  height: auto;
   filter: drop-shadow(0 12px 22px #0005);
   animation: pop 0.4s ease-out;
 }
@@ -574,36 +572,36 @@ header b {
 
 .who {
   display: flex;
-  gap: 10px;
   align-items: center;
-  font-weight: 700;
+  gap: 10px;
   margin: 6px 0;
+  font-weight: 700;
 }
 
 .who img {
   width: 40px;
   height: 40px;
+  border: 2px solid var(--acc);
   border-radius: 50%;
   object-fit: cover;
-  border: 2px solid var(--acc);
 }
 
 .pill {
   display: inline-block;
+  margin: 2px 4px 2px 0;
   padding: 3px 12px;
   border: 1.5px solid var(--ink);
   border-radius: 99px;
   font-size: 13px;
   font-weight: 500;
-  margin: 2px 4px 2px 0;
 }
 
 .hmw {
-  font: italic 600 21px / 1.35 var(--d);
   margin: 10px 0;
+  font: italic 600 21px/1.35 var(--d);
 }
 
-/* before / after flow */
+/* Before / after flow */
 .ba {
   margin: 26px 0;
   padding: 24px;
@@ -615,8 +613,8 @@ header b {
 .ba .fl {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
   align-items: center;
+  gap: 10px;
   margin-top: 16px;
 }
 
@@ -637,7 +635,7 @@ header b {
 
 .nd.ac {
   background: var(--acc);
-  color: #fff;
+  color: var(--on);
 }
 
 .ar {
@@ -651,18 +649,16 @@ header b {
   gap: 8px;
 }
 
-
-/* 9. Comparison table, stats & quotes
-   ========================================================================== */
+/* ---------- 9. Comparison table, stats and quotes ---------- */
 .tw {
-  overflow-x: auto;
   margin: 20px 0;
+  overflow-x: auto;
 }
 
 table {
-  border-collapse: collapse;
   width: 100%;
   min-width: 560px;
+  border-collapse: collapse;
   font-size: 15px;
 }
 
@@ -683,7 +679,7 @@ td.y {
   color: var(--acc);
 }
 
-/* highlighted column on hover */
+/* Highlighted column on hover */
 .h {
   background: #ba3c1618;
 }
@@ -699,34 +695,32 @@ td.y {
 }
 
 .qt {
+  max-width: 690px;
+  margin: 20px 0;
   padding: 22px 24px;
   border-left: 5px solid var(--acc);
-  background: var(--card);
   border-radius: 0 18px 18px 0;
-  margin: 20px 0;
-  font: italic 600 21px / 1.4 var(--d);
-  max-width: 690px;
+  background: var(--card);
+  font: italic 600 21px/1.4 var(--d);
 }
 
 .qt small {
   display: block;
+  margin-top: 8px;
   font: 500 13px var(--b);
   font-style: normal;
   color: var(--mut);
-  margin-top: 8px;
 }
 
-
-/* 10. Lightbox & reveal animation
-   ========================================================================== */
+/* ---------- 10. Lightbox and reveal animation ---------- */
 #lb {
   position: fixed;
   inset: 0;
   z-index: 99999;
-  background: #000d;
   display: none;
   place-items: center;
   padding: 20px;
+  background: #000d;
   cursor: zoom-out;
 }
 
@@ -735,8 +729,8 @@ td.y {
 }
 
 #lb img {
-  max-height: 92vh;
   max-width: 96vw;
+  max-height: 92vh;
   border-radius: 10px;
   background: #fff;
 }
@@ -752,20 +746,7 @@ td.y {
   transform: none;
 }
 
-
-/* 11. Next project, footer & header name link
-   ========================================================================== */
-/* name in the header links to the portfolio landing page */
-.brand {
-  color: inherit;
-  text-decoration: none;
-}
-
-.brand:hover {
-  opacity: 0.7;
-}
-
-/* small next-project link */
+/* ---------- 11. Next project and footer ---------- */
 .pager {
   display: flex;
   justify-content: flex-end;
@@ -779,8 +760,8 @@ td.y {
   border-radius: 12px;
   background: var(--card);
   color: var(--ink);
-  text-decoration: none;
   text-align: right;
+  text-decoration: none;
   transition: transform 0.15s;
 }
 
@@ -791,14 +772,14 @@ td.y {
 .pager small {
   display: block;
   margin-bottom: 2px;
-  font: 700 10px var(--b);
+  font: 700 11px var(--b);
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--acc);
 }
 
 .pager b {
-  font: 600 15px / 1.2 var(--d);
+  font: 600 15px/1.2 var(--d);
 }
 
 footer {
@@ -812,12 +793,10 @@ footer p {
 }
 
 footer b {
-  font: 800 clamp(34px, 6vw, 64px) / 1 var(--d);
+  font: 800 clamp(34px, 6vw, 64px)/1 var(--d);
 }
 
-
-/* 12. Responsive & reduced motion
-   ========================================================================== */
+/* ---------- 12. Responsive and reduced motion ---------- */
 @media (max-width: 900px) {
   .hero {
     grid-template-columns: 1fr;

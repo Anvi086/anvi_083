@@ -1,102 +1,222 @@
-<!DOCTYPE html>
+\<!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>ghar. | Case study by Anvi Kashelikar</title>
-<meta name="description" content="A case study on ghar., an app that helps new Maharashtrian students settle into life at RMIT in Melbourne.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Inter:wght@400;500;700&display=swap">
-<link rel="stylesheet" href="project1-style.css">
-</head>
-<body>
-<div id="pg"></div>
-<header><a class="brand" href="../index.html" aria-label="Anvi Kashelikar, back to portfolio home"><b>Anvi Kashelikar</b></a><button id="th" aria-label="Toggle light and dark">◐ Theme</button></header>
-<div class="wrap">
-<section class="hero">
-<div><p class="eb">People Project · RMIT · 2026</p>
-<h1>Helping Maharashtrian students settle into <em>life at RMIT</em></h1>
-<p class="lead">ghar. is an app that puts a settling-in checklist, advice from other students, a map of Indian stores, events and a weekly budget in one place.</p></div>
-<div class="stage" id="stage"><img data-im="welcome" class="i2" data-d="10" alt="ghar. landing page"><img class="badge" data-im="icon" data-d="26" alt="ghar. app icon"></div>
-</section>
-<div class="meta">
-<div><small>My role</small>Solo: research, analysis, personas, concept, prototype and testing</div>
-<div><small>Tools</small>Miro, Figma, Lyssna, Adobe Express</div>
-<div><small>Timeline</small>June 2026 to October 2026</div>
-<div><small>Course</small>People Project, RMIT</div>
-</div>
-<div class="cs">
-<nav class="side" id="side" aria-label="Sections"></nav>
-<div id="main">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>ghar. | Case study by Anvi Kashelikar</title>
+    <meta name="description" content="A case study on ghar., an app that helps new Maharashtrian students settle into life at RMIT in Melbourne." />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Inter:wght@400;500;700&display=swap"
+    />
+    <link rel="stylesheet" href="project1-style.css" />
+  </head>
+  <body>
+    <div id="pg"></div>
 
-<section class="sx" data-t="Overview"><p class="eb">Overview</p><h2>Settling in shouldn’t depend on luck</h2>
-<div class="rv"><p>The Maharashtrian students at RMIT are undergraduate and postgraduate students, many from Pune, who support each other academically, socially and culturally while they adjust to life in Australia.</p>
-<p>When they arrive, the basics are scattered across chats and feeds, the real cost of living comes as a surprise, and meeting other Maharashtrian students happens by chance. I designed ghar. to bring the essentials into one trusted place.</p></div>
-<div class="grid rv"><div class="card"><b>The community</b><p>Students from Maharashtra studying at RMIT in Melbourne.</p></div><div class="card"><b>The problem</b><p>Advice is scattered, costs are underestimated, and community is found by luck.</p></div><div class="card"><b>What I built</b><p>A prototype of ghar., tested with students on Lyssna.</p></div></div></section>
+    <header>
+      <a class="brand" href="../index.html" aria-label="Anvi Kashelikar, back to portfolio home"><b>Anvi Kashelikar</b></a>
+      <button id="th" aria-label="Toggle light and dark">◐ Theme</button>
+    </header>
 
-<section class="sx" data-t="Research"><p class="eb">Research</p><h2>Starting with what I didn’t know</h2>
-<div class="rv"><p>Before any interviews I wrote down everything I assumed, using an empathy map and a context map, and treated each assumption as a hypothesis. My first persona, Siya, was imagined to feel lonely around festivals like Ganesh Chaturthi and Diwali.</p>
-<p>I then broke daily life into tasks like finding groceries, building community, finding part-time work and sorting out banking and a myki. Across all of them, students had no single system. Each new problem sent them back to step one.</p>
-<h3>Five interviews</h3>
-<p>I interviewed five Maharashtrian students at RMIT who had all been in Melbourne for less than a year. I chose recent arrivals on purpose, because their problems were still fresh instead of softened by time. I trialled the guide on one person first and reworded repetitive questions after feedback.</p></div>
-<div class="bars rv" id="bars"></div>
-<h3>What the interviews showed</h3>
-<div class="grid g2 rv" id="ins"></div>
-<div class="qt rv" id="qt" tabindex="0" role="button" aria-label="Next quote"></div>
-<h3>What already exists</h3>
-<div class="rv"><p>A community group exists: the Maharashtra Mandal of Victoria, set up in 1981, says it wants to guide newly arrived students. But its focus is festivals, language and culture, not groceries, living costs or trustworthy local resources.</p>
-<p>Official cost figures exist too (roughly $80 to $120 a week for groceries, $35 to $45 for transport, $150 to $400 for accommodation), but they sit across university pages, visa sites and blogs. Facebook groups and WhatsApp chains fill the gap, with the same scattered, hard-to-verify problem I heard in interviews.</p></div>
-<figure class="fig rv"><img class="zoom" data-im="comm" alt="Existing communities: MMVIC, RMIT cost page, Study Australia and a Marathi mandal on Instagram"><figcaption>Existing communities and sources. Click to enlarge.</figcaption></figure></section>
+    <div class="wrap">
+      <!-- Hero -->
+      <section class="hero">
+        <div>
+          <p class="eb">People Project · RMIT · 2026</p>
+          <h1>Helping Maharashtrian students settle into <em>life at RMIT</em></h1>
+          <p class="lead">ghar. is an app that puts a settling-in checklist, advice from other students, a map of Indian stores, events and a weekly budget in one place.</p>
+        </div>
+        <div class="stage" id="stage">
+          <img data-im="welcome" class="i2" data-d="10" alt="ghar. landing page" />
+          <img class="badge" data-im="icon" data-d="26" alt="ghar. app icon" />
+        </div>
+      </section>
 
-<section class="sx" data-t="Analysis"><p class="eb">Analysis</p><h2>Two kinds of newcomer</h2>
-<div class="rv"><p>I coded the social part of each transcript into four categories: how people find events, how much effort they put into finding community, how connected they feel, and how they first met other Maharashtrian students. I turned the differences into variables and placed each student on them with a letter from A to E.</p>
-<p>Two groups appeared. Students who searched actively and wanted events and clubs became Sanika. Students who put in little effort and let events find them through friends or their feed became Aarav. One student sat in the middle but leaned towards Sanika. Everyone shared the same practical struggles when they arrived.</p></div>
-<figure class="fig rv"><img class="zoom" data-im="thematic" alt="Thematic analysis board on Miro"><figcaption>Thematic analysis on Miro. Click to enlarge.</figcaption></figure>
-<div class="tabs rv" id="ptabs"></div><div id="persona" class="rv"></div>
-<h3>Mapping the mess</h3>
-<div class="rv"><p>The ecosystem map shows the student in the middle, pulling from a dozen disconnected sources. Family, friends, flatmates, WhatsApp groups and Google or ChatGPT are daily contacts. The Maharashtra Mandal, RMIT Indian Club, LinkedIn and RMIT Student Support only come up occasionally.</p></div>
-<div class="two rv"><figure class="fig"><img class="zoom" data-im="eco" alt="Ecosystem map for a Maharashtrian student"><figcaption>Ecosystem map. Closer icons mean daily contact.</figcaption></figure><figure class="fig"><img class="zoom" data-im="flow" alt="Flow of finding groceries and settling-in information"><figcaption>Flow: finding groceries and settling-in info.</figcaption></figure></div>
-<div class="band rv"><p class="eb">The core tension</p><p style="margin:0;font:600 22px/1.4 var(--d)">The problem isn’t a lack of information. It’s the lack of one trustworthy, repeatable starting point, for logistics and for community alike.</p></div></section>
+      <!-- Project details -->
+      <div class="meta">
+        <div><small>My role</small>Solo: research, analysis, personas, concept, prototype and testing</div>
+        <div><small>Tools</small>Miro, Figma, Lyssna, Adobe Express</div>
+        <div><small>Timeline</small>June 2026 to October 2026</div>
+        <div><small>Course</small>People Project, RMIT</div>
+      </div>
 
-<section class="sx" data-t="Define"><p class="eb">Define</p><h2>Four needs to design for</h2>
-<div class="rv"><p>I wrote four problem statements in the format from class: the user needs something because of an insight. Two come from the personas and two cover new Maharashtrian students more broadly.</p></div>
-<div class="grid g2 rv" id="ps"></div>
-<div class="rv"><h3>Checking I had the right problems</h3>
-<p>I tested the statements three ways. Asking why led every problem back to the same cause: students have no single place to start. A pain and gain map put each frustration next to what solving it would give a student. For anti-problems, I wrote down how I could make each problem worse, such as hiding costs until after arrival, then flipped those into things my solution should do.</p>
-<p class="hmw">“How might we help new students know where to start and get the basics sorted quickly, on their own?”</p>
-<p class="hmw">“How might we make it easy for students to find their people and plans, without relying on luck or what shows up in their feed?”</p></div></section>
+      <div class="cs">
+        <nav class="side" id="side" aria-label="Sections"></nav>
+        <div id="main">
+          <!-- Overview -->
+          <section class="sx" data-t="Overview">
+            <p class="eb">Overview</p>
+            <h2>Settling in shouldn’t depend on luck</h2>
+            <div class="rv">
+              <p>The Maharashtrian students at RMIT are undergraduate and postgraduate students, many from Pune, who support each other academically, socially and culturally while they adjust to life in Australia.</p>
+              <p>When they arrive, the basics are scattered across chats and feeds, the real cost of living comes as a surprise, and meeting other Maharashtrian students happens by chance. I designed ghar. to bring the essentials into one trusted place.</p>
+            </div>
+            <div class="grid rv">
+              <div class="card"><b>The community</b><p>Students from Maharashtra studying at RMIT in Melbourne.</p></div>
+              <div class="card"><b>The problem</b><p>Advice is scattered, costs are underestimated, and community is found by luck.</p></div>
+              <div class="card"><b>What I built</b><p>A prototype of ghar., tested with students on Lyssna.</p></div>
+            </div>
+          </section>
 
-<section class="sx" data-t="Ideate"><p class="eb">Ideate</p><h2>From sketches to a name</h2>
-<div class="rv"><p>I narrowed my ideas to five features and tied each one to a problem statement and a persona. The checklist and the map answer mostly to Aarav, who wants to sort the basics on his own. The advice feed and events page answer mostly to Sanika, who wants real community and guidance she can trust.</p>
-<p>I sketched each feature as a wireflow, so the arrows show the path someone takes, for example from the home page into a short guide on getting a myki.</p></div>
-<div class="grid rv"><figure class="fig"><img class="zoom" data-im="sk1" alt="Wireframe 1"></figure><figure class="fig"><img class="zoom" data-im="sk2" alt="Wireframe 2"></figure><figure class="fig"><img class="zoom" data-im="sk3" alt="Wireframe 3"></figure></div>
-<div class="rv"><h3>Why “ghar.”</h3><p>Ghar means home in Marathi, which fits an app meant to help students feel settled in Melbourne.</p>
-<p>Before designing screens I made a mood board. I chose reds, oranges and yellows because they remind me of spices and Maharashtrian food, and they feel warm and welcoming. Click a colour to copy it.</p></div>
-<div class="sw rv" id="sw"></div>
-<figure class="fig rv"><img class="zoom" data-im="mood" alt="Mood board of app interfaces and spice-inspired colours"><figcaption>Mood board. Click to enlarge.</figcaption></figure></section>
+          <!-- Research -->
+          <section class="sx" data-t="Research">
+            <p class="eb">Research</p>
+            <h2>Starting with what I didn’t know</h2>
+            <div class="rv">
+              <p>Before any interviews I wrote down everything I assumed, using an empathy map and a context map, and treated each assumption as a hypothesis. My first persona, Siya, was imagined to feel lonely around festivals like Ganesh Chaturthi and Diwali.</p>
+              <p>I then broke daily life into tasks like finding groceries, building community, finding part-time work and sorting out banking and a myki. Across all of them, students had no single system. Each new problem sent them back to step one.</p>
+              <h3>Five interviews</h3>
+              <p>I interviewed five Maharashtrian students at RMIT who had all been in Melbourne for less than a year. I chose recent arrivals on purpose, because their problems were still fresh instead of softened by time. I trialled the guide on one person first and reworded repetitive questions after feedback.</p>
+            </div>
+            <div class="bars rv" id="bars"></div>
+            <h3>What the interviews showed</h3>
+            <div class="grid g2 rv" id="ins"></div>
+            <div class="qt rv" id="qt" tabindex="0" role="button" aria-label="Next quote"></div>
+            <h3>What already exists</h3>
+            <div class="rv">
+              <p>A community group exists: the Maharashtra Mandal of Victoria, set up in 1981, says it wants to guide newly arrived students. But its focus is festivals, language and culture, not groceries, living costs or trustworthy local resources.</p>
+              <p>Official cost figures exist too (roughly $80 to $120 a week for groceries, $35 to $45 for transport, $150 to $400 for accommodation), but they sit across university pages, visa sites and blogs. Facebook groups and WhatsApp chains fill the gap, with the same scattered, hard-to-verify problem I heard in interviews.</p>
+            </div>
+            <figure class="fig rv">
+              <img class="zoom" data-im="comm" alt="Existing communities: MMVIC, RMIT cost page, Study Australia and a Marathi mandal on Instagram" />
+              <figcaption>Existing communities and sources. Click to enlarge.</figcaption>
+            </figure>
+          </section>
 
-<section class="sx" data-t="Solution"><p class="eb">Solution</p><h2>Meet ghar.</h2>
-<div class="rv"><p>Five features, each solving for a specific persona and need. Pick one to see the screens.</p></div>
-<div class="tabs rv" id="ftabs"></div>
-<div class="fx rv" id="fx"></div>
-<div class="ba rv" id="ba"></div></section>
+          <!-- Analysis -->
+          <section class="sx" data-t="Analysis">
+            <p class="eb">Analysis</p>
+            <h2>Two kinds of newcomer</h2>
+            <div class="rv">
+              <p>I coded the social part of each transcript into four categories: how people find events, how much effort they put into finding community, how connected they feel, and how they first met other Maharashtrian students. I turned the differences into variables and placed each student on them with a letter from A to E.</p>
+              <p>Two groups appeared. Students who searched actively and wanted events and clubs became Sanika. Students who put in little effort and let events find them through friends or their feed became Aarav. One student sat in the middle but leaned towards Sanika. Everyone shared the same practical struggles when they arrived.</p>
+            </div>
+            <figure class="fig rv">
+              <img class="zoom" data-im="thematic" alt="Thematic analysis board on Miro" />
+              <figcaption>Thematic analysis on Miro. Click to enlarge.</figcaption>
+            </figure>
+            <div class="tabs rv" id="ptabs"></div>
+            <div id="persona" class="rv"></div>
+            <h3>Mapping the mess</h3>
+            <div class="rv">
+              <p>The ecosystem map shows the student in the middle, pulling from a dozen disconnected sources. Family, friends, flatmates, WhatsApp groups and Google or ChatGPT are daily contacts. The Maharashtra Mandal, RMIT Indian Club, LinkedIn and RMIT Student Support only come up occasionally.</p>
+            </div>
+            <div class="two rv">
+              <figure class="fig">
+                <img class="zoom" data-im="eco" alt="Ecosystem map for a Maharashtrian student" />
+                <figcaption>Ecosystem map. Closer icons mean daily contact.</figcaption>
+              </figure>
+              <figure class="fig">
+                <img class="zoom" data-im="flow" alt="Flow of finding groceries and settling-in information" />
+                <figcaption>Flow: finding groceries and settling-in info.</figcaption>
+              </figure>
+            </div>
+            <div class="band rv">
+              <p class="eb">The core tension</p>
+              <p style="margin: 0; font: 600 22px/1.4 var(--d)">The problem isn’t a lack of information. It’s the lack of one trustworthy, repeatable starting point, for logistics and for community alike.</p>
+            </div>
+          </section>
 
-<section class="sx" data-t="Compare"><p class="eb">Competitor analysis</p><h2>Why not just use what exists?</h2>
-<div class="rv"><p>Each tool covers a piece, but none gives new students one trusted place for the basics, advice from peers and community. Hover a column to compare.</p></div>
-<div class="tw rv"><table id="cmp"></table></div></section>
+          <!-- Define -->
+          <section class="sx" data-t="Define">
+            <p class="eb">Define</p>
+            <h2>Four needs to design for</h2>
+            <div class="rv">
+              <p>I wrote four problem statements in the format from class: the user needs something because of an insight. Two come from the personas and two cover new Maharashtrian students more broadly.</p>
+            </div>
+            <div class="grid g2 rv" id="ps"></div>
+            <div class="rv">
+              <h3>Checking I had the right problems</h3>
+              <p>I tested the statements three ways. Asking why led every problem back to the same cause: students have no single place to start. A pain and gain map put each frustration next to what solving it would give a student. For anti-problems, I wrote down how I could make each problem worse, such as hiding costs until after arrival, then flipped those into things my solution should do.</p>
+              <p class="hmw">“How might we help new students know where to start and get the basics sorted quickly, on their own?”</p>
+              <p class="hmw">“How might we make it easy for students to find their people and plans, without relying on luck or what shows up in their feed?”</p>
+            </div>
+          </section>
 
-<section class="sx" data-t="Validation"><p class="eb">Validation</p><h2>Did it work?</h2>
-<div class="rv"><p>I tested each feature on Lyssna, with 6 participants per test and 7 for the map. Each test matched what the feature was meant to fix: first clicks for navigation, ratings for ease and trust, and initial impressions for pages that need to explain themselves.</p></div>
-<div class="grid rv" id="val"></div>
-<div class="tabs rv" id="qtabs"></div><div class="qt rv" id="vq"></div>
-<div class="band rv"><p class="eb">Takeaway</p><p style="margin:0;font:600 21px/1.45 var(--d)">Everyone found the myki step on their first click, and students understood what each page was for. The scores to improve are budget confidence (4.3) and trust in the advice (4.5). One student said they would still do their own research, which is fair.</p></div></section>
+          <!-- Ideate -->
+          <section class="sx" data-t="Ideate">
+            <p class="eb">Ideate</p>
+            <h2>From sketches to a name</h2>
+            <div class="rv">
+              <p>I narrowed my ideas to five features and tied each one to a problem statement and a persona. The checklist and the map answer mostly to Aarav, who wants to sort the basics on his own. The advice feed and events page answer mostly to Sanika, who wants real community and guidance she can trust.</p>
+              <p>I sketched each feature as a wireflow, so the arrows show the path someone takes, for example from the home page into a short guide on getting a myki.</p>
+            </div>
+            <div class="grid rv">
+              <figure class="fig"><img class="zoom" data-im="sk1" alt="Wireframe 1" /></figure>
+              <figure class="fig"><img class="zoom" data-im="sk2" alt="Wireframe 2" /></figure>
+              <figure class="fig"><img class="zoom" data-im="sk3" alt="Wireframe 3" /></figure>
+            </div>
+            <div class="rv">
+              <h3>Why “ghar.”</h3>
+              <p>Ghar means home in Marathi, which fits an app meant to help students feel settled in Melbourne.</p>
+              <p>Before designing screens I made a mood board. I chose reds, oranges and yellows because they remind me of spices and Maharashtrian food, and they feel warm and welcoming. Click a colour to copy it.</p>
+            </div>
+            <div class="sw rv" id="sw"></div>
+            <figure class="fig rv">
+              <img class="zoom" data-im="mood" alt="Mood board of app interfaces and spice-inspired colours" />
+              <figcaption>Mood board. Click to enlarge.</figcaption>
+            </figure>
+          </section>
 
-<section class="sx" data-t="Reflection"><p class="eb">Reflection</p><h2>What I take from this</h2>
-<div class="grid rv"><div class="card"><b>What went well</b><p>Starting from five interviews meant every feature traced back to a real need, from interviews to personas to problem statements.</p></div><div class="card"><b>What I learned</b><p>The two personas pulled in different directions: one wants community, one wants independence. The app had to work for both.</p></div><div class="card"><b>What I would change</b><p>Validate the personas with one of the interviewees, test with more students, and seek feedback every week instead of waiting for submission.</p></div></div></section>
-</div></div>
-<nav class="pager" aria-label="More projects"><a href="../project2/project2.html" rel="next"><small>Next project →</small><b>Project 2</b></a></nav>
-<footer><b>Thank you.</b><p style="color:var(--mut)">Anvi Kashelikar · anvi6307@gmail.com</p></footer>
-</div>
-<div id="lb" role="dialog" aria-label="Enlarged image"><img alt=""></div>
-<script src="project1-script.js"></script>
-</body>
+          <!-- Solution -->
+          <section class="sx" data-t="Solution">
+            <p class="eb">Solution</p>
+            <h2>Meet ghar.</h2>
+            <div class="rv"><p>Five features, each solving for a specific persona and need. Pick one to see the screens.</p></div>
+            <div class="tabs rv" id="ftabs"></div>
+            <div class="fx rv" id="fx"></div>
+            <div class="ba rv" id="ba"></div>
+          </section>
+
+          <!-- Compare -->
+          <section class="sx" data-t="Compare">
+            <p class="eb">Competitor analysis</p>
+            <h2>Why not just use what exists?</h2>
+            <div class="rv"><p>Each tool covers a piece, but none gives new students one trusted place for the basics, advice from peers and community. Hover a column to compare.</p></div>
+            <div class="tw rv"><table id="cmp"></table></div>
+          </section>
+
+          <!-- Validation -->
+          <section class="sx" data-t="Validation">
+            <p class="eb">Validation</p>
+            <h2>Did it work?</h2>
+            <div class="rv">
+              <p>I tested each feature on Lyssna, with 6 participants per test and 7 for the map. Each test matched what the feature was meant to fix: first clicks for navigation, ratings for ease and trust, and initial impressions for pages that need to explain themselves.</p>
+            </div>
+            <div class="grid rv" id="val"></div>
+            <div class="tabs rv" id="qtabs"></div>
+            <div class="qt rv" id="vq"></div>
+            <div class="band rv">
+              <p class="eb">Takeaway</p>
+              <p style="margin: 0; font: 600 21px/1.45 var(--d)">Everyone found the myki step on their first click, and students understood what each page was for. The scores to improve are budget confidence (4.3) and trust in the advice (4.5). One student said they would still do their own research, which is fair.</p>
+            </div>
+          </section>
+
+          <!-- Reflection -->
+          <section class="sx" data-t="Reflection">
+            <p class="eb">Reflection</p>
+            <h2>What I take from this</h2>
+            <div class="grid rv">
+              <div class="card"><b>What went well</b><p>Starting from five interviews meant every feature traced back to a real need, from interviews to personas to problem statements.</p></div>
+              <div class="card"><b>What I learned</b><p>The two personas pulled in different directions: one wants community, one wants independence. The app had to work for both.</p></div>
+              <div class="card"><b>What I would change</b><p>Validate the personas with one of the interviewees, test with more students, and seek feedback every week instead of waiting for submission.</p></div>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <nav class="pager" aria-label="More projects">
+        <a href="../project2/project2.html" rel="next"><small>Next project →</small><b>Project 2</b></a>
+      </nav>
+
+      <footer>
+        <b>Thank you.</b>
+        <p style="color: var(--mut)">Anvi Kashelikar · anvi6307@gmail.com</p>
+      </footer>
+    </div>
+
+    <div id="lb" role="dialog" aria-label="Enlarged image"><img alt="" /></div>
+    <script src="project1-script.js"></script>
+  </body>
 </html>
